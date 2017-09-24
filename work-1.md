@@ -1,6 +1,7 @@
 # 視窗程式設計
 ## work 1
-`<!DOCTYPE html>
+`
+<!DOCTYPE html>
 <html>
   <head>
     <style>
@@ -28,4 +29,5 @@
       https://github.com/cccnqu/wp106a</a></li>
     </ul>  
   </body>
-</html>`
+</html>
+`
